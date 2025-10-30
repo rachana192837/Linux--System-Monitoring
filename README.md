@@ -19,14 +19,14 @@ It shows **CPU**, **memory**, **disk**, and **network usage** in a live terminal
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This project is part of my exploration into **Operating Systems** and **Systems-level programming** — focusing on how Linux manages and exposes real-time resource information.  
 It uses `/proc` files (like `/proc/stat`, `/proc/meminfo`, `/proc/net/dev`) to collect system data and displays it in a clean, human-readable format.
 
 ---
 
-## 🚀 Features
+## Features
 
 ✅ Displays **CPU usage** percentage  
 ✅ Tracks **RAM usage** in MB  
@@ -37,12 +37,17 @@ It uses `/proc` files (like `/proc/stat`, `/proc/meminfo`, `/proc/net/dev`) to c
 
 ---
 
-## 💻 Demo Output
+##  Demo Output
 ---
 ======================================== LINUX SYSTEM RESOURCE MONITOR (/proc)
 
-CPU Usage:        12.34% Memory Usage:     3050.12MB / 7980.25MB (38.20%) Disk Usage:       42.56GB / 100.00GB (42.56%) Network Speed:    ↑ 4.23 KB/s   ↓ 15.67 KB/s Press Ctrl+C to exit.
-## ⚙️ How It Works
+CPU Usage:        12.34% Memory 
+Usage:     3050.12MB / 7980.25MB (38.20%) 
+Disk Usage:       42.56GB / 100.00GB (42.56%)
+Network Speed:    ↑ 4.23 KB/s   ↓ 15.67 KB/s 
+Press Ctrl+C to exit.
+
+## How It Works
 
 The monitor reads real-time data directly from Linux kernel interfaces:
 
@@ -57,7 +62,7 @@ These are updated every second to simulate a live system dashboard.
 
 ---
 
-## 🛠️ Installation
+## Installation
 
 Make sure you have **Python 3** installed.
 
