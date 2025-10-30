@@ -1,11 +1,11 @@
-# 🖥️ Linux System Resource Monitor
+# Linux System Resource Monitor
 
 A **real-time system monitoring tool** built in **Python** that reads directly from the Linux `/proc` filesystem — without using external libraries like `psutil`.  
 It shows **CPU**, **memory**, **disk**, and **network usage** in a live terminal dashboard.
 
 ---
 
-## 📚 Table of Contents
+##  Table of Contents
 - [Overview](#overview)
 - [Features](#features)
 - [Demo Output](#demo-output)
@@ -28,12 +28,12 @@ It uses `/proc` files (like `/proc/stat`, `/proc/meminfo`, `/proc/net/dev`) to c
 
 ## Features
 
-✅ Displays **CPU usage** percentage  
-✅ Tracks **RAM usage** in MB  
-✅ Monitors **Disk space** utilization  
-✅ Shows **Network upload/download** speeds  
-✅ Works on **any Linux-based system**  
-✅ No external dependencies — uses only Python standard library
+ Displays **CPU usage** percentage  
+ Tracks **RAM usage** in MB  
+ Monitors **Disk space** utilization  
+ Shows **Network upload/download** speeds  
+ Works on **any Linux-based system**  
+ No external dependencies — uses only Python standard library
 
 ---
 
